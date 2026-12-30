@@ -1,13 +1,13 @@
-Copyright (c) 2026 Sivan Technology. All Rights Reserved.
+Copyright (c) 2026 Sivan Technologies. All Rights Reserved.
 
 This repository ("Sivan Ai Claude Plugin") and its contents—including manifests,
 configuration files, skill definitions, and documentation—are the proprietary
-intellectual property of Sivan Technology (https://www.sivantech.online).
+intellectual property of Sivan Technologies (https://www.sivantech.online).
 
 1. Permitted Use
    You may install and use this unmodified plugin through Claude, Claude Desktop,
    or Claude Code solely to connect to the official Sivan Ai MCP service at
-   https://api.sivantech.online/mcp, subject to Sivan Technology's Terms of
+   https://api.sivantech.online/mcp, subject to Sivan Technologies's Terms of
    Service (https://www.sivantech.online/terms) and Privacy Policy
    (https://www.sivantech.online/privacy).
 
@@ -15,10 +15,10 @@ intellectual property of Sivan Technology (https://www.sivantech.online).
    Except as expressly permitted above, no license or right is granted to copy,
    modify, fork for redistribution, rebrand, sublicense, sell, or publish
    derivative plugin packages or marketplaces using the Sivan Ai name, logos,
-   or skill definitions without prior written permission from Sivan Technology.
+   or skill definitions without prior written permission from Sivan Technologies.
 
 3. Trademarks & Official Origin
-   "Sivan", "Sivan Ai", and "Sivan Technology" are trademarks of Sivan Technology.
+   "Sivan", "Sivan Ai", and "Sivan Technologies" are trademarks of Sivan Technologies.
    The sole official repository for this plugin is:
    https://github.com/Sivan-Technologies/sivan-claude-plugin
 

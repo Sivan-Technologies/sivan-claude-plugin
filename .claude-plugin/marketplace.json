@@ -2,9 +2,9 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "sivan-ai-marketplace",
   "version": "1.1.2",
-  "description": "Official Sivan Ai plugin marketplace by Sivan Technology for multi-chain stablecoin payments, milestone Service Agreements, live FX quotes, and local Nigerian bank settlements.",
+  "description": "Official Sivan Ai plugin marketplace by Sivan Technologies for multi-chain stablecoin payments, milestone Service Agreements, live FX quotes, and local Nigerian bank settlements.",
   "owner": {
-    "name": "Sivan Technology",
+    "name": "Sivan Technologies",
     "email": "support@sivantech.online"
   },
   "plugins": [
@@ -12,7 +12,7 @@
       "name": "sivan-ai",
       "description": "Multi-chain stablecoin payments, milestone Service Agreements, live NGN/GHS FX quotes, and Nigerian bank settlements via Sivan Ai MCP.",
       "author": {
-        "name": "Sivan Technology"
+        "name": "Sivan Technologies"
       },
       "category": "finance",
       "source": "./",
