@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sivan-ai": {
+      "type": "http",
+      "url": "https://api.sivantech.online/mcp"
+    }
+  }
+}
